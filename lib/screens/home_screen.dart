@@ -33,11 +33,14 @@ class _HomeScreenState extends State<HomeScreen> {
   Future<void> _pick() async {
     setState(() => _busy = true);
     try {
-      final file = await FilePicker.pickFile(
-        type: FileType.custom,
-        allowedExtensions: DocType.supportedExtensions,
-      );
+      // 안드로이드는 .hwp/.hwpx 의 파일 종류(MIME)를 몰라서 확장자 필터를 쓰면
+      // 선택 창에서 회색으로 막힘 → 모든 파일을 보여주고 고른 뒤 확장자 확인
+      final file = await FilePicker.pickFile(type: FileType.any);
       if (file == null) return; // 취소
+      if (DocType.fromFileName(file.name) == DocType.unknown) {
+        _showError('지원하지 않는 파일입니다. PDF, 한글(HWP·HWPX), 엑셀(XLSX·XLS)만 열 수 있어요.');
+        return;
+      }
       final bytes = await file.readAsBytes();
       if (file.path != null) await _store.add(file.name, file.path!);
       if (!mounted) return;
