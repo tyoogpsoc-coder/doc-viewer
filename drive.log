@@ -1,0 +1,103 @@
+Resolving dependencies...
+Downloading packages...
+  cross_file 0.3.5+5 (0.4.0 available)
+  flutter_lints 5.0.0 (6.0.0 available)
+! flutter_rust_bridge 2.11.1 (overridden) (2.13.0 available)
+  lints 5.1.1 (6.1.0 available)
+  material_color_utilities 0.13.0 (0.13.1 available)
+  test_api 0.7.14 (0.7.15 available)
+  vector_math 2.4.3 (2.4.4 available)
+  xml 7.0.1 (7.1.0 available)
+Got dependencies!
+8 packages have newer versions incompatible with dependency constraints.
+Try `flutter pub outdated` for more information.
+Running Gradle task 'assembleDebug'...                          
+The --precompile flag is no longer used and does nothing.
+Resolving dependencies...
+Downloading packages...
+  args 2.4.2 (2.7.0 available)
+  collection 1.18.0 (1.19.1 available)
+  convert 3.1.1 (3.1.2 available)
+  crypto 3.0.3 (3.0.8 available)
+  ed25519_edwards 0.3.1 (0.3.2 available)
+  github 9.17.0 (9.26.0 available)
+  http 1.1.0 (1.6.0 available)
+  http_parser 4.0.2 (4.1.2 available)
+  logging 1.2.0 (1.3.0 available)
+  path 1.8.0 (1.9.1 available)
+  petitparser 5.4.0 (7.1.0 available)
+  source_span 1.10.0 (1.10.2 available)
+  toml 0.14.0 (0.18.0 available)
+  version 3.0.0 (3.0.2 available)
+  yaml 3.1.2 (3.1.4 available)
+Got dependencies!
+15 packages have newer versions incompatible with dependency constraints.
+Try `dart pub outdated` for more information.
+Compiling bin/build_tool_runner.dart to kernel file bin/build_tool_runner.dill.
+INFO: Precompiled binaries are disabled
+INFO: Building flutter_rhwp for x86_64-linux-android
+INFO: Building flutter_rhwp for i686-linux-android
+INFO: Building flutter_rhwp for x86_64-linux-android
+Running Gradle task 'assembleDebug'...                            273.8s
+✓ Built build/app/outputs/flutter-apk/app-debug.apk
+Installing build/app/outputs/flutter-apk/app-debug.apk...          765ms
+I/flutter ( 6585): The Dart VM service is listening on http://127.0.0.1:43153/FXHLUf9dVJY=/
+D/FlutterRenderer( 6585): Width is zero. 0,0
+D/FlutterRenderer( 6585): Width is zero. 0,0
+D/FlutterJNI( 6585): Sending viewport metrics to the engine.
+D/FlutterJNI( 6585): Sending viewport metrics to the engine.
+VMServiceFlutterDriver: Connecting to Flutter application at http://127.0.0.1:38917/CCq7WT39nR8=/
+VMServiceFlutterDriver: Isolate found with number: 3336997100636847
+VMServiceFlutterDriver: Isolate 3336997100636847 is runnable.
+VMServiceFlutterDriver: Isolate is paused at start.
+VMServiceFlutterDriver: Attempting to resume isolate
+I/flutter ( 6585): 00:00 +0: 1. 홈 화면
+VMServiceFlutterDriver: Connected to Flutter application.
+D/FlutterJNI( 6585): Sending viewport metrics to the engine.
+D/CompatibilityChangeReporter( 6585): Compat change id reported: 236825255; UID 10192; state: ENABLED
+I/flutter ( 6585): 00:02 +1: 2. PDF 열기 · 페이지 수 · 페이지 이동
+D/EGL_emulation( 6585): app_time_stats: avg=354.76ms min=258.51ms max=582.53ms count=4
+D/CompatibilityChangeReporter( 6585): Compat change id reported: 247079863; UID 10192; state: ENABLED
+D/pdf_renderer( 6585): OpenDataDocument. Created file: /data/user/0/com.example.docviewer.doc_viewer/cache/b658e08b3b464f879941831dfc64ea0f.pdf
+D/pdf_renderer( 6585): OpenFileDocument. File: /data/user/0/com.example.docviewer.doc_viewer/cache/b658e08b3b464f879941831dfc64ea0f.pdf
+D/ProfileInstaller( 6585): Installing profile for com.example.docviewer.doc_viewer
+VMServiceFlutterDriver: request_data message is taking a long time to complete...
+D/EGL_emulation( 6585): app_time_stats: avg=856.79ms min=110.59ms max=2240.61ms count=3
+D/EGL_emulation( 6585): app_time_stats: avg=2592.90ms min=2592.90ms max=2592.90ms count=1
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:d5f6039d: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:d5f6039d: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6585): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{5ac2fa9 VFE...... .F....ID 0,0-1080,2337 #1} is not served.
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:dd423f39: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:dd423f39: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6585): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{5ac2fa9 VFE...... .F....ID 0,0-1080,2337 #1} is not served.
+I/AssistStructure( 6585): Flattened final assist data: 468 bytes, containing 1 windows, 3 views
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:9f354481: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:9f354481: onFailed at PHASE_CLIENT_VIEW_SERVED
+W/InputMethodManager( 6585): Ignoring showSoftInput() as view=io.flutter.embedding.android.FlutterView{5ac2fa9 VFE...... .F...... 0,0-1080,2337 #1 aid=1073741824} is not served.
+D/EGL_emulation( 6585): app_time_stats: avg=724.62ms min=652.81ms max=796.42ms count=2
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:df8dbff8: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+I/ImeTracker( 6585): com.example.docviewer.doc_viewer:df8dbff8: onFailed at PHASE_CLIENT_VIEW_SERVED
+D/EGL_emulation( 6585): app_time_stats: avg=355.20ms min=14.61ms max=1800.03ms count=9
+D/EGL_emulation( 6585): app_time_stats: avg=2842.20ms min=2842.20ms max=2842.20ms count=1
+I/flutter ( 6585): 00:10 +2: 3. 엑셀 열기 · 시트 전환 · 셀 상세
+D/EGL_emulation( 6585): app_time_stats: avg=572.17ms min=506.17ms max=638.17ms count=2
+D/EGL_emulation( 6585): app_time_stats: avg=699.21ms min=546.69ms max=851.72ms count=2
+D/EGL_emulation( 6585): app_time_stats: avg=179.57ms min=18.00ms max=511.81ms count=7
+D/EGL_emulation( 6585): app_time_stats: avg=1081.71ms min=1081.71ms max=1081.71ms count=1
+I/flutter ( 6585): 00:13 +3: 4. 한글 HWP 열기 · 텍스트 보기
+D/EGL_emulation( 6585): app_time_stats: avg=974.07ms min=84.78ms max=3292.53ms count=4
+D/EGL_emulation( 6585): app_time_stats: avg=2043.56ms min=181.44ms max=3905.67ms count=2
+D/EGL_emulation( 6585): app_time_stats: avg=228.74ms min=29.94ms max=507.02ms count=7
+D/EGL_emulation( 6585): app_time_stats: avg=1090.61ms min=581.38ms max=1599.84ms count=2
+I/flutter ( 6585): 00:19 +4: 5. 한글 HWPX 열기 · 텍스트 보기
+D/EGL_emulation( 6585): app_time_stats: avg=1102.83ms min=100.81ms max=3022.75ms count=3
+D/EGL_emulation( 6585): app_time_stats: avg=1772.99ms min=185.05ms max=3360.92ms count=2
+D/EGL_emulation( 6585): app_time_stats: avg=161.44ms min=33.81ms max=228.89ms count=8
+D/EGL_emulation( 6585): app_time_stats: avg=218.58ms min=215.10ms max=230.38ms count=5
+D/EGL_emulation( 6585): app_time_stats: avg=804.09ms min=209.61ms max=1398.57ms count=2
+D/EGL_emulation( 6585): app_time_stats: avg=2678.16ms min=755.22ms max=4601.10ms count=2
+I/ewer.doc_viewer( 6585): NativeAlloc concurrent copying GC freed 1709(170KB) AllocSpace objects, 14(892KB) LOS objects, 49% free, 3107KB/6214KB, paused 1.622ms,9us total 290.848ms
+D/EGL_emulation( 6585): app_time_stats: avg=531.06ms min=508.25ms max=553.87ms count=2
+I/flutter ( 6585): 00:28 +5: (tearDownAll)
+I/flutter ( 6585): 00:28 +6: All tests passed!
+All tests passed.
